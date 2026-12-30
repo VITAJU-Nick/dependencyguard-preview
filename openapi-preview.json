@@ -1,0 +1,114 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "VITAJU DependencyGuard Preview (documentation-only)",
+    "version": "preview-0.1",
+    "description": "Documentation only: Preflight declared npm versions against a deliberately limited, pinned advisory snapshot and a simple SPDX-identifier policy. Not callable. Documentation-only product concept. No hosted or callable API, no live endpoint, no subscription, no billing, no promised service or SLA. All examples are fixed and fictional. Do not submit requests, sign up or pay. Never provide actual credentials, client data, logs or personal information."
+  },
+  "servers": [
+    {
+      "url": "https://example.invalid",
+      "description": "Intentionally non-resolving reserved placeholder; no service. Do not execute requests."
+    }
+  ],
+  "x-preview-only": true,
+  "x-service-available": false,
+  "security": [],
+  "paths": {
+    "/preview/example": {
+      "get": {
+        "operationId": "showDependencyGuardDocumentationExample",
+        "summary": "Static fictitious example (not callable)",
+        "description": "Documentation placeholder only; not a hosted processing function, no parameters or request body accepted. Feedback should describe the workflow or desired behavior using invented examples only. Do not share actual requests, private source, customer records, sensitive configuration, credentials or logs.",
+        "responses": {
+          "200": {
+            "description": "Illustrative document display only, not an actual HTTP response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "previewOnly",
+                    "serviceAvailable",
+                    "synthetic",
+                    "note",
+                    "exampleInput",
+                    "illustrativeOutput"
+                  ],
+                  "properties": {
+                    "previewOnly": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "serviceAvailable": {
+                      "type": "boolean",
+                      "enum": [
+                        false
+                      ]
+                    },
+                    "synthetic": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "note": {
+                      "type": "string"
+                    },
+                    "exampleInput": {
+                      "type": "object",
+                      "description": "Fixed fictitious conceptual input. Never submit data."
+                    },
+                    "illustrativeOutput": {
+                      "type": "object",
+                      "description": "Illustrative outcome only; not actual response."
+                    }
+                  }
+                },
+                "example": {
+                  "previewOnly": true,
+                  "serviceAvailable": false,
+                  "synthetic": true,
+                  "note": "Fixed fictitious conceptual illustration; not an actual external API response or proof of a production service. Some examples are simplified prose rather than wire contract.",
+                  "exampleInput": {
+                    "inventory": {
+                      "format": "list",
+                      "data": [
+                        {
+                          "ecosystem": "npm",
+                          "name": "fictional-demo-component",
+                          "version": "1.3.0-beta.1",
+                          "license": "MIT"
+                        }
+                      ]
+                    },
+                    "policy": {
+                      "allow": [
+                        "MIT"
+                      ],
+                      "deny": []
+                    }
+                  },
+                  "illustrativeOutput": {
+                    "vulnerability": "UNKNOWN",
+                    "license": "ALLOWED_BY_POLICY",
+                    "manualReviewRequired": true,
+                    "canAuthorizeDeployment": false,
+                    "comprehensiveScan": false,
+                    "note": "Fictional package not covered by selected snapshot; policy match is not legal license verification."
+                  }
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "No service. Non-operational documentation placeholder."
+          }
+        }
+      }
+    }
+  }
+}

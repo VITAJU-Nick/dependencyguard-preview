@@ -1,0 +1,33 @@
+{
+  "previewOnly": true,
+  "serviceAvailable": false,
+  "synthetic": true,
+  "note": "Fixed fictitious conceptual illustration; not an actual external API response or proof of a production service. Some examples are simplified prose rather than wire contract.",
+  "exampleInput": {
+    "inventory": {
+      "format": "list",
+      "data": [
+        {
+          "ecosystem": "npm",
+          "name": "fictional-demo-component",
+          "version": "1.3.0-beta.1",
+          "license": "MIT"
+        }
+      ]
+    },
+    "policy": {
+      "allow": [
+        "MIT"
+      ],
+      "deny": []
+    }
+  },
+  "illustrativeOutput": {
+    "vulnerability": "UNKNOWN",
+    "license": "ALLOWED_BY_POLICY",
+    "manualReviewRequired": true,
+    "canAuthorizeDeployment": false,
+    "comprehensiveScan": false,
+    "note": "Fictional package not covered by selected snapshot; policy match is not legal license verification."
+  }
+}
